@@ -1,4 +1,4 @@
-name: Build B-CODE APK
+name: Build B-CODE Release APK
 on:
   workflow_dispatch:
   push:
@@ -8,11 +8,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
-    env:
-      INCLUDE_LLAMA_ASSETS: "false"
+    timeout-minutes: 180
     steps:
-      - name: Liberer de la place
+      - name: Free runner disk space
         run: sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost
       - uses: actions/checkout@v4
         with:
@@ -22,19 +20,21 @@ jobs:
           distribution: temurin
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v4
-      - name: Installer les outils Android
+      - name: Install Android SDK tools
         run: |
           SDK="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDK" --licenses >/dev/null || true
           "$SDK" "platforms;android-36" "build-tools;36.0.0" "platform-tools" "cmake;3.31.6" "ndk;29.0.14206865"
-      - name: Dossiers de test absents de l'archive
+      - name: Create test directories omitted from source archive
         run: mkdir -p testing/android testing/common testing/lsp testing/tooling testing/unit
-      - name: Compiler
+      - name: Download full release assets
+        run: ./gradlew :app:assetsDownloadRelease --no-daemon --stacktrace --max-workers=3
+      - name: Build release APK with bundled assets
         run: >-
-          ./gradlew :app:assembleV8Debug --no-daemon --stacktrace --max-workers=3
+          ./gradlew :app:assembleV8Release --no-daemon --stacktrace --max-workers=3
           "-Dorg.gradle.jvmargs=-Xmx7g -Dkotlin.daemon.jvm.options=-Xmx4g --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.io=ALL-UNNAMED"
       - uses: actions/upload-artifact@v4
         with:
-          name: B-CODE-apk
-          path: app/build/outputs/apk/v8/debug/*.apk
+          name: B-CODE-release-apk-with-assets
+          path: app/build/outputs/apk/v8/release/*.apk
           if-no-files-found: error
