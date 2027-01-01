@@ -1,0 +1,1 @@
+-keep class org.appdevforall.codeonthego.lsp.debug.model.ThreadState { *; }

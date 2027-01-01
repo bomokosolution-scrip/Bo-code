@@ -1,0 +1,78 @@
+{
+  "definitions": {
+    "primary": "#8ab8ff",
+    "cursor": "#ffc940",
+    "primaryLight": "#2b4486",
+    "primaryInverse": "#1f4fd8",
+    "onPrimary": "#002a66",
+    "onPrimaryContainer": "#d8e6ff",
+    "surface": "#0b1026",
+    "surfaceInverse": "#e5e8ff",
+    "surfaceVariant": "#1b2247",
+    "onSurface": "#e5e8ff",
+    "onSurfaceVariant": "#c4c9e8",
+    "outline": "#8d93ba",
+
+    "type": "#55d9ec",
+    "keyword": "#cbadff",
+    "operator": "#89ddff",
+    "attribute": "#d7d97a",
+    "variable": "#f3a6e0",
+    "field" : "#ffb38a",
+    "constant": "#ffc940",
+    "number": "#ffc940",
+    "string": "#86e3a8",
+    "comment": "#9097bd",
+    "func.decl": "#8ab8ff",
+    "func.call": "#8ab8ff",
+
+    "java.package": "#e8c46a",
+
+    "kt.preproc":  "#9097bd",
+    "kt.property":  "#ffb38a",
+    "kt.punctuation.special": "#cbadff",
+    "kt.constructor": "#8ab8ff",
+    "kt.string.esc": "#55d9ec",
+
+    "xml.tag": "#ff8fab",
+    "xml.ref": "#8ab8ff",
+    "ns_prefix": "#cbadff",
+
+    "json.key": "#8ab8ff",
+    "json.escape": "#55d9ec",
+
+    "log.err.text": "#f44336",
+    "log.err.pr.fg" : "#000000",
+    "log.err.pr.bg" : "#f44336",
+
+    "log.warn.text": "#FFEB3B",
+    "log.warn.pr.fg" : "#000000",
+    "log.warn.pr.bg" : "#FFEB3B",
+
+    "log.info.text": "#4CAF50",
+    "log.info.pr.fg" : "#ffffff",
+    "log.info.pr.bg" : "#1f65c0",
+
+    "log.debug.text": "#f5f5f5",
+    "log.debug.pr.fg" : "#ffffff",
+    "log.debug.pr.bg" : "#9e9d24",
+
+    "log.verbose.text": "#4fc3f7",
+    "log.verbose.pr.fg" : "#000000",
+    "log.verbose.pr.bg" : "#ffffff",
+
+    "log.frame.text": "#8ab8ff",
+
+    "breakpoint.line.indicator": "#f44336",
+    "breakpoint.line.bg": "#f44336"
+  },
+  "editor": "@editor.json",
+  "languages": [
+    "@java.json",
+    "@json.json",
+    "@kotlin.json",
+    "@xml.json",
+    "@log.json",
+    "@generic.json"
+  ]
+}

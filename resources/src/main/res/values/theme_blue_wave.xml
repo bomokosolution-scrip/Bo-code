@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~  This file is part of AndroidIDE.
+  ~
+  ~  AndroidIDE is free software: you can redistribute it and/or modify
+  ~  it under the terms of the GNU General Public License as published by
+  ~  the Free Software Foundation, either version 3 of the License, or
+  ~  (at your option) any later version.
+  ~
+  ~  AndroidIDE is distributed in the hope that it will be useful,
+  ~  but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~  GNU General Public License for more details.
+  ~
+  ~  You should have received a copy of the GNU General Public License
+  ~   along with AndroidIDE.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+
+  <!--========================================================-->
+  <!--  Base theme -->
+  <!--========================================================-->
+
+  <color name="_blue_wave_light_colorPrimary">#ff1f4fd8</color>
+  <color name="_blue_wave_light_colorPrimaryContainer">#ffdce5ff</color>
+  <color name="_blue_wave_light_colorPrimaryDark">#ff1f4fd8</color>
+  <color name="_blue_wave_light_colorPrimaryInverse">#ff8ab8ff</color>
+  <color name="_blue_wave_light_colorOnPrimary">#ffffffff</color>
+  <color name="_blue_wave_light_colorOnPrimaryContainer">#ff001652</color>
+  <color name="_blue_wave_light_colorSecondary">#ff006978</color>
+  <color name="_blue_wave_light_colorSecondaryContainer">#ffbceff8</color>
+  <color name="_blue_wave_light_colorOnSecondary">#ffffffff</color>
+  <color name="_blue_wave_light_colorOnSecondaryContainer">#ff001f25</color>
+  <color name="_blue_wave_light_colorTertiary">#ff6d34c9</color>
+  <color name="_blue_wave_light_colorTertiaryContainer">#ffecddff</color>
+  <color name="_blue_wave_light_colorOnTertiary">#ffffffff</color>
+  <color name="_blue_wave_light_colorOnTertiaryContainer">#ff23005c</color>
+  <color name="_blue_wave_light_colorError">#ffb3261e</color>
+  <color name="_blue_wave_light_colorErrorContainer">#fff9dedc</color>
+  <color name="_blue_wave_light_colorOnError">#ffffffff</color>
+  <color name="_blue_wave_light_colorOnErrorContainer">#ff410e0b</color>
+  <color name="_blue_wave_light_colorBackground">#fffafaff</color>
+  <color name="_blue_wave_light_colorOnBackground">#ff141833</color>
+  <color name="_blue_wave_light_colorSurface">#ffffffff</color>
+  <color name="_blue_wave_light_colorSurfaceInverse">#ff2a2f4c</color>
+  <color name="_blue_wave_light_colorSurfaceVariant">#ffe4e7f8</color>
+  <color name="_blue_wave_light_colorOnSurface">#ff141833</color>
+  <color name="_blue_wave_light_colorOnSurfaceInverse">#fff0f1ff</color>
+  <color name="_blue_wave_light_colorOnSurfaceVariant">#ff424765</color>
+  <color name="_blue_wave_light_colorOutline">#ff6e749a</color>
+
+  <color name="_blue_wave_light_colorOutlineVariant">#ffc4c8e2</color>
+  <color name="_blue_wave_light_colorSurfaceDim">#ffd9dbec</color>
+  <color name="_blue_wave_light_colorSurfaceBright">#fffafaff</color>
+  <color name="_blue_wave_light_colorSurfaceContainerLowest">#ffffffff</color>
+  <color name="_blue_wave_light_colorSurfaceContainerLow">#fff4f5fd</color>
+  <color name="_blue_wave_light_colorSurfaceContainer">#ffeef0fb</color>
+  <color name="_blue_wave_light_colorSurfaceContainerHigh">#ffe8eaf8</color>
+  <color name="_blue_wave_light_colorSurfaceContainerHighest">#ffe2e5f5</color>
+
+  <style name="Theme.AndroidIDE.BlueWave" parent="Theme.AndroidIDE">
+    <item name="colorPrimary">@color/_blue_wave_light_colorPrimary</item>
+    <item name="colorPrimaryContainer">@color/_blue_wave_light_colorPrimaryContainer</item>
+    <item name="colorPrimaryDark">@color/_blue_wave_light_colorPrimaryDark</item>
+    <item name="colorPrimaryInverse">@color/_blue_wave_light_colorPrimaryInverse</item>
+
+    <item name="colorOnPrimary">@color/_blue_wave_light_colorOnPrimary</item>
+    <item name="colorOnPrimaryContainer">@color/_blue_wave_light_colorOnPrimaryContainer</item>
+
+    <item name="colorSecondary">@color/_blue_wave_light_colorSecondary</item>
+    <item name="colorSecondaryContainer">@color/_blue_wave_light_colorSecondaryContainer</item>
+    <item name="colorOnSecondary">@color/_blue_wave_light_colorOnSecondary</item>
+    <item name="colorOnSecondaryContainer">@color/_blue_wave_light_colorOnSecondaryContainer</item>
+
+    <item name="colorTertiary">@color/_blue_wave_light_colorTertiary</item>
+    <item name="colorTertiaryContainer">@color/_blue_wave_light_colorTertiaryContainer</item>
+    <item name="colorOnTertiary">@color/_blue_wave_light_colorOnTertiary</item>
+    <item name="colorOnTertiaryContainer">@color/_blue_wave_light_colorOnTertiaryContainer</item>
+
+    <item name="colorError">@color/_blue_wave_light_colorError</item>
+    <item name="colorErrorContainer">@color/_blue_wave_light_colorErrorContainer</item>
+    <item name="colorOnError">@color/_blue_wave_light_colorOnError</item>
+    <item name="colorOnErrorContainer">@color/_blue_wave_light_colorOnErrorContainer</item>
+
+    <item name="android:colorBackground">@color/_blue_wave_light_colorBackground</item>
+    <item name="colorOnBackground">@color/_blue_wave_light_colorOnBackground</item>
+
+    <item name="colorSurface">@color/_blue_wave_light_colorSurface</item>
+    <item name="colorSurfaceInverse">@color/_blue_wave_light_colorSurfaceInverse</item>
+    <item name="colorSurfaceVariant">@color/_blue_wave_light_colorSurfaceVariant</item>
+    <item name="colorOnSurface">@color/_blue_wave_light_colorOnSurface</item>
+    <item name="colorOnSurfaceInverse">@color/_blue_wave_light_colorOnSurfaceInverse</item>
+    <item name="colorOnSurfaceVariant">@color/_blue_wave_light_colorOnSurfaceVariant</item>
+
+    <item name="colorOutline">@color/_blue_wave_light_colorOutline</item>
+
+    <item name="popupMenuBackground">@color/_blue_wave_light_colorSurface</item>
+
+    <item name="colorOutlineVariant">@color/_blue_wave_light_colorOutlineVariant</item>
+    <item name="colorSurfaceDim">@color/_blue_wave_light_colorSurfaceDim</item>
+    <item name="colorSurfaceBright">@color/_blue_wave_light_colorSurfaceBright</item>
+    <item name="colorSurfaceContainerLowest">@color/_blue_wave_light_colorSurfaceContainerLowest</item>
+    <item name="colorSurfaceContainerLow">@color/_blue_wave_light_colorSurfaceContainerLow</item>
+    <item name="colorSurfaceContainer">@color/_blue_wave_light_colorSurfaceContainer</item>
+    <item name="colorSurfaceContainerHigh">@color/_blue_wave_light_colorSurfaceContainerHigh</item>
+    <item name="colorSurfaceContainerHighest">@color/_blue_wave_light_colorSurfaceContainerHighest</item>
+  </style>
+
+  <!--========================================================-->
+  <!--  Dark variant-->
+  <!--========================================================-->
+
+  <color name="_blue_wave_dark_colorPrimary">#ff8ab8ff</color>
+  <color name="_blue_wave_dark_colorPrimaryContainer">#ff15468f</color>
+  <color name="_blue_wave_dark_colorPrimaryDark">#ff8ab8ff</color>
+  <color name="_blue_wave_dark_colorPrimaryInverse">#ff1f4fd8</color>
+  <color name="_blue_wave_dark_colorOnPrimary">#ff002a66</color>
+  <color name="_blue_wave_dark_colorOnPrimaryContainer">#ffd8e6ff</color>
+  <color name="_blue_wave_dark_colorSecondary">#ff55d9ec</color>
+  <color name="_blue_wave_dark_colorSecondaryContainer">#ff00505c</color>
+  <color name="_blue_wave_dark_colorOnSecondary">#ff00363e</color>
+  <color name="_blue_wave_dark_colorOnSecondaryContainer">#ffbceff8</color>
+  <color name="_blue_wave_dark_colorTertiary">#ffcbadff</color>
+  <color name="_blue_wave_dark_colorTertiaryContainer">#ff4c2d8a</color>
+  <color name="_blue_wave_dark_colorOnTertiary">#ff35126f</color>
+  <color name="_blue_wave_dark_colorOnTertiaryContainer">#ffecddff</color>
+  <color name="_blue_wave_dark_colorError">#fff2b8b5</color>
+  <color name="_blue_wave_dark_colorErrorContainer">#ff8c1d18</color>
+  <color name="_blue_wave_dark_colorOnError">#ff601410</color>
+  <color name="_blue_wave_dark_colorOnErrorContainer">#fff9dedc</color>
+  <color name="_blue_wave_dark_colorBackground">#ff0b1026</color>
+  <color name="_blue_wave_dark_colorOnBackground">#ffe5e8ff</color>
+  <color name="_blue_wave_dark_colorSurface">#ff0b1026</color>
+  <color name="_blue_wave_dark_colorSurfaceInverse">#ffe5e8ff</color>
+  <color name="_blue_wave_dark_colorSurfaceVariant">#ff222a4d</color>
+  <color name="_blue_wave_dark_colorOnSurface">#ffe5e8ff</color>
+  <color name="_blue_wave_dark_colorOnSurfaceInverse">#ff262b47</color>
+  <color name="_blue_wave_dark_colorOnSurfaceVariant">#ffc4c9e8</color>
+  <color name="_blue_wave_dark_colorOutline">#ff8d93ba</color>
+
+  <color name="_blue_wave_dark_colorOutlineVariant">#ff3a4270</color>
+  <color name="_blue_wave_dark_colorSurfaceDim">#ff0b1026</color>
+  <color name="_blue_wave_dark_colorSurfaceBright">#ff30375c</color>
+  <color name="_blue_wave_dark_colorSurfaceContainerLowest">#ff070b1c</color>
+  <color name="_blue_wave_dark_colorSurfaceContainerLow">#ff11173a</color>
+  <color name="_blue_wave_dark_colorSurfaceContainer">#ff151c40</color>
+  <color name="_blue_wave_dark_colorSurfaceContainerHigh">#ff1c2449</color>
+  <color name="_blue_wave_dark_colorSurfaceContainerHighest">#ff252d55</color>
+
+  <style name="Theme.AndroidIDE.BlueWave.Dark" parent="Theme.AndroidIDE.BlueWave">
+    <item name="colorPrimary">@color/_blue_wave_dark_colorPrimary</item>
+    <item name="colorPrimaryContainer">@color/_blue_wave_dark_colorPrimaryContainer</item>
+    <item name="colorPrimaryDark">@color/_blue_wave_dark_colorPrimaryDark</item>
+    <item name="colorPrimaryInverse">@color/_blue_wave_dark_colorPrimaryInverse</item>
+
+    <item name="colorOnPrimary">@color/_blue_wave_dark_colorOnPrimary</item>
+    <item name="colorOnPrimaryContainer">@color/_blue_wave_dark_colorOnPrimaryContainer</item>
+
+    <item name="colorSecondary">@color/_blue_wave_dark_colorSecondary</item>
+    <item name="colorSecondaryContainer">@color/_blue_wave_dark_colorSecondaryContainer</item>
+    <item name="colorOnSecondary">@color/_blue_wave_dark_colorOnSecondary</item>
+    <item name="colorOnSecondaryContainer">@color/_blue_wave_dark_colorOnSecondaryContainer</item>
+
+    <item name="colorTertiary">@color/_blue_wave_dark_colorTertiary</item>
+    <item name="colorTertiaryContainer">@color/_blue_wave_dark_colorTertiaryContainer</item>
+    <item name="colorOnTertiary">@color/_blue_wave_dark_colorOnTertiary</item>
+    <item name="colorOnTertiaryContainer">@color/_blue_wave_dark_colorOnTertiaryContainer</item>
+
+    <item name="colorError">@color/_blue_wave_dark_colorError</item>
+    <item name="colorErrorContainer">@color/_blue_wave_dark_colorErrorContainer</item>
+    <item name="colorOnError">@color/_blue_wave_dark_colorOnError</item>
+    <item name="colorOnErrorContainer">@color/_blue_wave_dark_colorOnErrorContainer</item>
+
+    <item name="android:colorBackground">@color/_blue_wave_dark_colorBackground</item>
+    <item name="colorOnBackground">@color/_blue_wave_dark_colorOnBackground</item>
+
+    <item name="colorSurface">@color/_blue_wave_dark_colorSurface</item>
+    <item name="colorSurfaceInverse">@color/_blue_wave_dark_colorSurfaceInverse</item>
+    <item name="colorSurfaceVariant">@color/_blue_wave_dark_colorSurfaceVariant</item>
+    <item name="colorOnSurface">@color/_blue_wave_dark_colorOnSurface</item>
+    <item name="colorOnSurfaceInverse">@color/_blue_wave_dark_colorOnSurfaceInverse</item>
+    <item name="colorOnSurfaceVariant">@color/_blue_wave_dark_colorOnSurfaceVariant</item>
+
+    <item name="colorOutline">@color/_blue_wave_dark_colorOutline</item>
+
+    <item name="popupMenuBackground">@color/_blue_wave_dark_colorSurface</item>
+    <item name="colorOutlineVariant">@color/_blue_wave_dark_colorOutlineVariant</item>
+    <item name="colorSurfaceDim">@color/_blue_wave_dark_colorSurfaceDim</item>
+    <item name="colorSurfaceBright">@color/_blue_wave_dark_colorSurfaceBright</item>
+    <item name="colorSurfaceContainerLowest">@color/_blue_wave_dark_colorSurfaceContainerLowest</item>
+    <item name="colorSurfaceContainerLow">@color/_blue_wave_dark_colorSurfaceContainerLow</item>
+    <item name="colorSurfaceContainer">@color/_blue_wave_dark_colorSurfaceContainer</item>
+    <item name="colorSurfaceContainerHigh">@color/_blue_wave_dark_colorSurfaceContainerHigh</item>
+    <item name="colorSurfaceContainerHighest">@color/_blue_wave_dark_colorSurfaceContainerHighest</item>
+  </style>
+
+</resources>
